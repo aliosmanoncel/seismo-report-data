@@ -1,0 +1,8 @@
+EventID,Time_UTC,Lat,Lon,Depth_km,MagType,Mag,Region
+us6000tgb9,2026-07-28T07:27:15.512Z,32.6817,130.7217,10,mww,6.8,"5 km E of Uto, Japan (MAINSHOCK)"
+us6000tgba,2026-07-28T08:08:35.421Z,32.3529,130.5868,10,mww,5.6,"16 km NE of Tsunagi, Japan"
+us6000tgbb,2026-07-28T08:18:54.076Z,32.3585,130.5429,10,mww,4.9,"14 km NNE of Tsunagi, Japan"
+us6000tgbc,2026-07-28T10:03:13.200Z,32.5747,130.753,10,mww,4.4,"10 km ESE of Uki, Japan"
+us6000tgbd,2026-07-28T10:09:38.222Z,32.43,130.675,10,mww,4.4,"10 km SE of Honmachi, Japan"
+us6000tgbe,2026-07-28T12:26:18.600Z,32.6443,130.7799,10,mww,4.7,"8 km SSW of Mifune, Japan"
+us6000tgbf,2026-07-28T14:01:56.881Z,32.5384,130.494,9.343,mww,4.8,"10 km WNW of Honmachi, Japan"
